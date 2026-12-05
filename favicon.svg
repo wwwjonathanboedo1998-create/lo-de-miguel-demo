@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Parrilla Lo de Miguel">
+  <rect width="48" height="48" rx="12" fill="#14110e"/>
+  <rect x="8" y="11" width="32" height="26" rx="3" fill="none" stroke="#e6c07b" stroke-width="2"/>
+  <path d="M16 11v26M24 11v26M32 11v26M8 19h32M8 27h32" stroke="#e07a45" stroke-width="1.6"/>
+</svg>
